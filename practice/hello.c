@@ -1,8 +1,15 @@
-/* Hello world program */
-
 #include <stdio.h>
+
+void increment(int a)
+{
+    a++;
+}
 
 int main(void)
 {
-    printf("Hello, World!\n");  // Actually do the work here
+    int i = 10;
+
+    increment(i);
+
+    printf("i == %d\n", i);  // What does this print?
 }
