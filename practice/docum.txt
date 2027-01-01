@@ -282,3 +282,52 @@ for (initialize things; loop if this is true; do this after each loop)
 for (;;) {
     printf("I will print this again and again and again\n");
 }
+
+
+
+
+===switch заявление===
+
+Пример на switch:
+
+
+int goat_count = 2;
+
+    switch (goat_count) {
+        case 0:
+            printf("You have no goats.\n");
+            break;
+
+        case 1:
+            printf("You have a singular goat.\n");
+            break;
+
+        case 2:
+            printf("You have a brace of goats.\n");
+            break;
+
+        default:
+            printf("You have a bona fide plethora of goats!\n");
+            break;
+    }
+
+
+default будет выполнен, если все остальные case не выполнились.
+
+
+Пример на if-else:
+
+
+if (goat_count == 0)
+    printf("You have no goats.\n");
+else if (goat_count == 1)
+    printf("You have a singular goat.\n");
+else if (goat_count == 2)
+    printf("You have a brace of goats.\n");
+else
+    printf("You have a bona fide plethora of goats!\n");
+
+
+-switch быстрее переходит к правильному коду
+
+-if-else может делать такие вещи, как реляционные условности: <, >= и плавающие точки и др, в то время, как switch не может.
